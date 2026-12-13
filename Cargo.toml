@@ -1,0 +1,24 @@
+[package]
+name = "podcast-opml"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Safe OPML 2.0 and extended podcast migration parser/writer preserving episode progress, played states, folders, and vendor attributes"
+readme = "README.md"
+repository = "https://github.com/attila-lin/podcast-opml"
+documentation = "https://docs.rs/podcast-opml"
+keywords = ["podcast", "opml", "rss", "overcast", "migration"]
+categories = ["parser-implementations", "encoding", "multimedia::audio"]
+
+[features]
+default = []
+serde = ["dep:serde"]
+
+[dependencies]
+quick-xml = "0.41"
+serde = { version = "1", features = ["derive"], optional = true }
+thiserror = "2"
+url = "2"
+
+[dev-dependencies]
+serde_json = "1"
